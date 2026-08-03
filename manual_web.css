@@ -194,13 +194,14 @@ header {
 }
 
 .hero-text h1{
-  font-size:4rem;
+  font-size:6rem;
   line-height:1.1;
   margin-bottom:20px;
 }
 
 .hero-text p{
-  color:#0a51eb;
+  color:#00050f;
+  font-size:1.2rem;
 }
 
 /* ABOUT */
